@@ -1,0 +1,23 @@
+[
+  {
+    "name": "freeCodeCamp",
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "description": "Open-source curriculum and tools for learning to code.",
+    "language": "TypeScript",
+    "starredAt": "2025-02-14"
+  },
+  {
+    "name": "ohmyzsh",
+    "url": "https://github.com/ohmyzsh/ohmyzsh",
+    "description": "A framework for managing your Zsh configuration.",
+    "language": "Shell",
+    "starredAt": "2025-01-28"
+  },
+  {
+    "name": "public-apis",
+    "url": "https://github.com/public-apis/public-apis",
+    "description": "A collective list of free APIs for development.",
+    "language": "Python",
+    "starredAt": "2024-12-09"
+  }
+]
