@@ -2,10 +2,26 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Stargazers log</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <h1>Stargazers log</h1>
-    <p>A log of the repositories I've starred.</p>
+    <main>
+      <h1>Stargazers log</h1>
+      <p>A log of the repositories I've starred.</p>
+      <section aria-labelledby="repositories-heading">
+        <h2 id="repositories-heading">Starred repositories</h2>
+        <ul id="repositories" aria-live="polite" role="status" aria-busy="true">
+          <li class="status">Loading repositories…</li>
+        </ul>
+        <noscript>
+          <p class="status status-error" role="alert">
+            JavaScript is required to load the starred repositories.
+          </p>
+        </noscript>
+      </section>
+    </main>
   </body>
 </html>
